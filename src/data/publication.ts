@@ -25,6 +25,13 @@ export const preprintData: Publication[] = [
 export const publicationData: Publication[] = [
   // If you don't want to show publications, just make the array empty.
   {
+    year: "2027",
+    conference: "The 15th International Conference on Learning Representations (ICLR)",
+    title: "Introspecting Alignment Shifts Beyond Behaviors Implanted Through Fine-Tuning",
+    authors: "Kotaro Yoshida, Laura Gomezjurado Gonzalez, Yukinori Yamamoto, Yuji Naraki, Ryotaro Shimizu, Wenya Wang",
+    paperUrl: "https://openreview.net/forum?id=pCBz41FHGN",
+  },
+  {
     year: "2026",
     conference: "The 14th International Conference on Learning Representations (ICLR)",
     title: "DisTaC: Conditioning Task Vectors via Distillation for Robust Model Merging",
